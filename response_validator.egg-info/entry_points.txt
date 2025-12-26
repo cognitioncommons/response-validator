@@ -1,0 +1,2 @@
+[console_scripts]
+response-validator = response_validator.cli:main
